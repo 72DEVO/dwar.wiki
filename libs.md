@@ -1,0 +1,16 @@
+* respoo
+* media
+* gameCDN
+* gameEmu
+* sds
+* audio
+* video
+* image
+* music
+* soundrec
+* movie
+* tv
+* mv
+* videorec
+* photo
+* savedimg
